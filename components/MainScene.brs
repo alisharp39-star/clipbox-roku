@@ -4,17 +4,10 @@ sub init()
 end sub
 
 function onKeyEvent(key as String, press as Boolean) as Boolean
-
-    if press = false
-        return false
-    end if
-
-    if key = "back"
-        return false
-    end if
+    if not press then return false
 
     print "Remote button: "; key
 
-    return true
-
+    ' Nothing is handled yet, so let Roku process every key.
+    return false
 end function

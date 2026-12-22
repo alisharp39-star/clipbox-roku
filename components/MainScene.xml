@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="MainScene" extends="Scene">
+
+    <children>
+
+        <Label
+            id="appTitle"
+            text="CLIPBOX"
+            translation="[100,50]"
+            width="1000"
+            height="100"
+            />
+
+        <Label
+            id="welcome"
+            text="Movies &amp; TV Shows"
+            translation="[100,160]"
+            width="1000"
+            height="60"
+            />
+
+    </children>
+
+</component>

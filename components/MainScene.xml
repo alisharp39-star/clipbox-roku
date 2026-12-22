@@ -1,25 +1,211 @@
-<?xml version="1.0" encoding="utf-8" ?>
-
+<?xml version="1.0" encoding="utf-8"?>
 <component name="MainScene" extends="Scene">
+<script type="text/brightscript" uri="MainScene.brs" />
+<children>
+    <Rectangle
+        width="1280"
+        height="720"
+        color="#101018FF" />
+    <Label
+        text="CLIPBOX"
+        translation="[70,40]"
+        width="500"
+        height="80"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="MOVIES     TV SHOWS     SEARCH     MY LIST"
+        translation="[70,140]"
+        width="1100"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="Popular Movies"
+        translation="[70,240]"
+        width="500"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Rectangle
+        translation="[70,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[350,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[630,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[910,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+</children>
+</component>
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MainScene" extends="Scene">
+<script type="text/brightscript" uri="MainScene.brs" />
+<children>
+    <Rectangle
+        width="1280"
+        height="720"
+        color="#101018FF" />
+    <Label
+        text="CLIPBOX"
+        translation="[70,40]"
+        width="500"
+        height="80"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="MOVIES     TV SHOWS     SEARCH     MY LIST"
+        translation="[70,140]"
+        width="1100"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="Popular Movies"
+        translation="[70,240]"
+        width="500"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Rectangle
+        translation="[70,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[350,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[630,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[910,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+</children>
+</component>
+<script type="text/brightscript" uri="MainScene.brs" />
 
-    <children>
+<children>
 
-        <Label
-            id="appTitle"
-            text="CLIPBOX"
-            translation="[100,50]"
-            width="1000"
-            height="100"
-            />
+    <Rectangle
+        width="1280"
+        height="720"
+        color="#101018FF" />
 
-        <Label
-            id="welcome"
-            text="Movies &amp; TV Shows"
-            translation="[100,160]"
-            width="1000"
-            height="60"
-            />
+    <Label
+        text="CLIPBOX"
+        translation="[70,40]"
+        width="500"
+        height="80"
+        color="#FFFFFFFF"
+        />
 
-    </children>
+    <Label
+        text="MOVIES     TV SHOWS     SEARCH     MY LIST"
+        translation="[70,140]"
+        width="1100"
+        height="60"
+        color="#FFFFFFFF"
+        />
 
+    <Label
+        text="Popular Movies"
+        translation="[70,240]"
+        width="500"
+        height="60"
+        color="#FFFFFFFF"
+        />
+
+    <Rectangle
+        translation="[70,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+
+    <Rectangle
+        translation="[350,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+
+    <Rectangle
+        translation="[630,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+
+    <Rectangle
+        translation="[910,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+
+</children>
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MainScene" extends="Scene">
+<script type="text/brightscript" uri="MainScene.brs" />
+<children>
+    <Rectangle
+        width="1280"
+        height="720"
+        color="#101018FF" />
+    <Label
+        text="CLIPBOX"
+        translation="[70,40]"
+        width="500"
+        height="80"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="MOVIES     TV SHOWS     SEARCH     MY LIST"
+        translation="[70,140]"
+        width="1100"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Label
+        text="Popular Movies"
+        translation="[70,240]"
+        width="500"
+        height="60"
+        color="#FFFFFFFF"
+        />
+    <Rectangle
+        translation="[70,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[350,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[630,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+    <Rectangle
+        translation="[910,320]"
+        width="250"
+        height="300"
+        color="#303044FF" />
+</children>
 </component>
